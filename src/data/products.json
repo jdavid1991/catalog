@@ -36,7 +36,7 @@
         "image": "/images/tom_and_jerry.gif"
       }
     ],
-    "available": false,
+    "available": true,
     "description": "Versátil, fresca y lista para combinar con cualquier outfit."
   },
   {
@@ -76,16 +76,22 @@
   },
   {
     "id": 5,
-    "name": "Camiseta de Verano Coral",
+    "name": "The Amazing Spiderman",
     "category": "Verano",
     "gender": "Niñ@s",
-    "size": "4 / 6 / 8",
-    "price": 26.9,
-    "color": "Coral",
+    "size": "14",
+    "price": 30000,
+    "color": "blanco",
     "material": "Transpirable",
     "badge": "Verano",
     "palette": "bg-rose-400",
-    "image": "/images/camiseta-verano-coral.jpg",
+     "variants": [
+      {
+        "color": "blanco",
+        "hex": "#ffffff",
+        "image": "/images/the_amazing_spiderman.gif"
+      }
+    ],
     "available": true,
     "description": "Ligera, fresca y alegre para días soleados y actividades."
   },
