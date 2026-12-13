@@ -240,6 +240,19 @@ function App() {
               formatCOP={formatCOP}
             />
 
+            <p
+              className={`text-center text-xs sm:text-sm ${
+                themeMode === "halloween"
+                  ? "text-orange-100/70"
+                  : themeMode === "christmas"
+                    ? "text-emerald-700"
+                    : "text-slate-500"
+              }`}
+            >
+              Las imágenes son de referencia y pueden variar respecto al
+              producto final.
+            </p>
+
             <Pagination
               pageNumbers={pageNumbers}
               safeCurrentPage={safeCurrentPage}
