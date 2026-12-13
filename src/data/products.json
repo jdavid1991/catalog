@@ -97,22 +97,28 @@
   },
   {
     "id": 6,
-    "name": "Camiseta Negra Minimal",
-    "category": "Minimal",
-    "gender": "Mujeres",
+    "name": "Nike",
+    "category": "Hombres",
+    "gender": "Hombres",
     "size": "S / M / L / XL",
-    "price": 30.25,
+    "price": 30000,
     "color": "Negro",
     "material": "Algodón premium",
     "badge": "Nuevo",
-    "palette": "bg-slate-700",
-    "image": "/images/camiseta-negra-minimal.jpg",
+    "palette": "bg-slate-900",
+    "variants": [
+      {
+        "color": "blanco",
+        "hex": "#ffffff",
+        "image": "/images/nike.gif"
+      }
+    ],
     "available": true,
     "description": "Simple y elegante, con un ajuste limpio y moderno."
   },
   {
     "id": 7,
-    "name": "Camiseta Urbana Negra",
+    "name": "Levis",
     "category": "Urban",
     "gender": "Hombres",
     "size": "M / L / XL",
@@ -122,9 +128,9 @@
     "palette": "bg-slate-900",
     "variants": [
       {
-        "color": "negro",
-        "hex": "#111827",
-        "image": "/images/camiseta-urbana-negra.gif"
+        "color": "blanco",
+        "hex": "#ffffff",
+        "image": "/images/levis.gif"
       }
     ],
     "available": true,
@@ -132,22 +138,85 @@
   },
   {
     "id": 8,
-    "name": "Camiseta Deportivo Azul",
+    "name": "Adidas",
     "category": "Deportivo",
     "gender": "Hombres",
     "size": "S / M / L / XL",
-    "price": 31000,
+    "price": 30000,
     "material": "Microfibra ligera",
     "badge": "Popular",
     "palette": "bg-blue-700",
     "variants": [
       {
-        "color": "azul",
-        "hex": "#1d4ed8",
-        "image": "/images/camiseta-deportivo-azul.gif"
+        "color": "blanco",
+        "hex": "#ffffff",
+        "image": "/images/adidas.gif"
       }
     ],
     "available": true,
     "description": "Ideal para un estilo casual con máxima libertad de movimiento."
+  },
+    {
+    "id": 9,
+    "name": "Sonic",
+    "category": "Verano",
+    "gender": "Niñ@s",
+    "size": "14",
+    "price": 30000,
+    "color": "blanco",
+    "material": "Transpirable",
+    "badge": "Verano",
+    "palette": "bg-rose-400",
+     "variants": [
+      {
+        "color": "blanco",
+        "hex": "#ffffff",
+        "image": "/images/sonic.gif"
+      }
+    ],
+    "available": true,
+    "description": "Ligera, fresca y alegre para días soleados y actividades."
+  },
+    {
+    "id": 10,
+    "name": "Snoopy Summer",
+    "category": "Verano",
+    "gender": "Niñ@s",
+    "size": "14",
+    "price": 30000,
+    "color": "blanco",
+    "material": "Transpirable",
+    "badge": "Verano",
+    "palette": "bg-rose-400",
+     "variants": [
+      {
+        "color": "blanco",
+        "hex": "#ffffff",
+        "image": "/images/snoopy_summer.gif"
+      }
+    ],
+    "available": true,
+    "description": "Ligera, fresca y alegre para días soleados y actividades."
+  },
+    {
+    "id": 11,
+    "name": "Paw Patrol",
+    "category": "Verano",
+    "gender": "Niñ@s",
+    "size": "14",
+    "price": 30000,
+    "color": "blanco",
+    "material": "Transpirable",
+    "badge": "Verano",
+    "palette": "bg-rose-400",
+     "variants": [
+      {
+        "color": "blanco",
+        "hex": "#ffffff",
+        "image": "/images/paw_patrol.gif"
+      }
+    ],
+    "available": true,
+    "description": "Ligera, fresca y alegre para días soleados y actividades."
   }
 ]
